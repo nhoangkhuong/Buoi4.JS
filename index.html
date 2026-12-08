@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio JavaScript — Nguyễn Hoàng Khương (88243020270)</title>
+    <meta name="description" content="Portfolio cá nhân giới thiệu quá trình học tập và kết quả thực hiện Lab 08, Lab 09, Lab 10 — Nguyễn Hoàng Khương, MSSV 88243020270, Lớp 26C3INF50902701." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="Trang chủ Portfolio Nguyễn Hoàng Khương">
+                <span class="brand-badge">NHK</span>
+                <span>
+                    Nguyễn Hoàng Khương
+                    <span class="brand-sub">Portfolio Lab 08 – 10</span>
+                </span>
+            </a>
+
+            <nav aria-label="Điều hướng chính">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#gioi-thieu" class="active">Giới thiệu</a></li>
+                    <li><a href="#qua-trinh">Quá trình học tập</a></li>
+                    <li><a href="#ket-qua">Danh sách bài Lab</a></li>
+                    <li><a href="#tong-ket">Tổng kết</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="icon-btn" id="themeToggle" aria-label="Đổi chế độ sáng tối" title="Chuyển chế độ Sáng / Tối">
+                    <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero / Introduction -->
+        <section class="hero" id="gioi-thieu">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="eyebrow">
+                            <span class="eyebrow-dot"></span>
+                            Portfolio Thực hành JavaScript &amp; jQuery
+                        </div>
+                        <h1>
+                            Xin chào, mình là <br />
+                            <span class="highlight">Nguyễn Hoàng Khương</span>
+                        </h1>
+                        <p class="hero-lead">
+                            Đây là trang portfolio cá nhân tổng hợp quá trình học tập, ghi chú kỹ thuật và kết quả hoàn thiện <strong>03 bài thực hành Lab 08, Lab 09 và Lab 10</strong> — từ nền tảng ngôn ngữ JavaScript, thao tác DOM &amp; xử lý sự kiện đến xây dựng giao diện tương tác bằng jQuery.
+                        </p>
+
+                        <div class="student-meta">
+                            <div class="meta-pill">
+                                <span>MSSV:</span>
+                                <strong>88243020270</strong>
+                            </div>
+                            <div class="meta-pill">
+                                <span>Lớp học phần:</span>
+                                <strong>26C3INF50902701</strong>
+                            </div>
+                        </div>
+
+                        <div class="hero-cta">
+                            <a href="#ket-qua" class="btn btn-primary">
+                                Xem toàn bộ bài Lab
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="Lab08/lab08-walkthrough01.html" target="_blank" rel="noopener" class="btn btn-outline">Lab 08</a>
+                            <a href="Lab09/lab09-walkthrough01.html" target="_blank" rel="noopener" class="btn btn-outline">Lab 09</a>
+                            <a href="Lab10/lab10-walkthrough01.html" target="_blank" rel="noopener" class="btn btn-outline">Lab 10</a>
+                        </div>
+                    </div>
+
+                    <aside class="profile-card" aria-label="Thông tin sinh viên">
+                        <div class="avatar-frame">
+                            <img src="images/avatar.jpg" alt="Ảnh chân dung sinh viên Nguyễn Hoàng Khương" />
+                        </div>
+                        <div class="profile-info">
+                            <h2>Nguyễn Hoàng Khương</h2>
+                            <p class="profile-role">Sinh viên Thực hành Lập trình Web</p>
+                            <dl class="profile-details">
+                                <div>
+                                    <dt>Họ và tên</dt>
+                                    <dd>Nguyễn Hoàng Khương</dd>
+                                </div>
+                                <div>
+                                    <dt>Mã số sinh viên</dt>
+                                    <dd>88243020270</dd>
+                                </div>
+                                <div>
+                                    <dt>Lớp học phần</dt>
+                                    <dd>26C3INF50902701</dd>
+                                </div>
+                                <div>
+                                    <dt>Nội dung hoàn thành</dt>
+                                    <dd>Lab 08, Lab 09 &amp; Lab 10</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </aside>
+                </div>
+
+                <!-- Summary Stats -->
+                <div class="stats-strip reveal">
+                    <div class="stat-card">
+                        <div class="stat-num" data-count="3">03</div>
+                        <div class="stat-label">Chuyên đề Lab hoàn thiện</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num" data-count="28">28</div>
+                        <div class="stat-label">Bài Walkthrough thực hành</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">4</div>
+                        <div class="stat-label">Công nghệ: HTML, CSS, JS, jQuery</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-label">Hoạt động độc lập &amp; có tài nguyên</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Journey Section -->
+        <section class="section" id="qua-trinh">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-tag">Lộ trình tiếp cận</span>
+                        <h2 class="section-title">Quá trình học tập qua 03 bài Lab</h2>
+                        <p class="section-desc">
+                            Mỗi bài Lab đánh dấu một bước tiến từ cú pháp JavaScript thuần đến lập trình hướng sự kiện và sử dụng thư viện jQuery để xử lý giao diện hiện đại.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="journey-grid">
+                    <!-- Lab 08 -->
+                    <article class="journey-card reveal">
+                        <div class="journey-top">
+                            <span class="lab-pill lab08">Lab 08</span>
+                            <span class="journey-count">11 Walkthroughs</span>
+                        </div>
+                        <h3>JavaScript 1: Language Foundations</h3>
+                        <p>
+                            Làm quen cách nhúng JavaScript nội tuyến và ngoại tuyến, sử dụng thẻ <code>&lt;noscript&gt;</code>, debug bằng Browser Console, thao tác chuỗi, ngày tháng, mảng, vòng lặp tạo lịch, phạm vi biến, hàm bậc cao và hàm khởi tạo đối tượng.
+                        </p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Embedded &amp; External JS</span>
+                            <span class="skill-tag">Arrays &amp; Loops</span>
+                            <span class="skill-tag">Functions</span>
+                            <span class="skill-tag">Objects &amp; Constructors</span>
+                        </div>
+                        <div class="journey-actions">
+                            <a href="Lab08/lab08-walkthrough01.html" target="_blank" rel="noopener" class="btn btn-primary">Mở Lab 08</a>
+                            <button type="button" class="btn btn-outline jump-filter" data-filter="lab08">Xem 11 bài</button>
+                        </div>
+                    </article>
+
+                    <!-- Lab 09 -->
+                    <article class="journey-card reveal">
+                        <div class="journey-top">
+                            <span class="lab-pill lab09">Lab 09</span>
+                            <span class="journey-count">8 Walkthroughs</span>
+                        </div>
+                        <h3>JavaScript 2: DOM &amp; Events</h3>
+                        <p>
+                            Chuyển từ <code>document.write()</code> sang thao tác trực tiếp trên cây DOM bằng <code>querySelector</code>, duyệt quan hệ cha–con, thêm/xóa phần tử động, đăng ký <code>addEventListener</code>, xử lý sự kiện <code>load</code>, focus/blur và kiểm tra dữ liệu biểu mẫu.
+                        </p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">DOM Selection</span>
+                            <span class="skill-tag">DOM Tree</span>
+                            <span class="skill-tag">Event Listeners</span>
+                            <span class="skill-tag">Form Validation</span>
+                        </div>
+                        <div class="journey-actions">
+                            <a href="Lab09/lab09-walkthrough01.html" target="_blank" rel="noopener" class="btn btn-primary">Mở Lab 09</a>
+                            <button type="button" class="btn btn-outline jump-filter" data-filter="lab09">Xem 8 bài</button>
+                        </div>
+                    </article>
+
+                    <!-- Lab 10 -->
+                    <article class="journey-card reveal">
+                        <div class="journey-top">
+                            <span class="lab-pill lab10">Lab 10</span>
+                            <span class="journey-count">9 Walkthroughs</span>
+                        </div>
+                        <h3>JavaScript 3: jQuery</h3>
+                        <p>
+                            Tích hợp jQuery qua CDN kèm fallback cục bộ, viết bộ chọn ngắn gọn và nâng cao, nối chuỗi sự kiện <code>.on()</code>/<code>.off()</code>, chèn phần tử DOM linh hoạt, tạo hiệu ứng Fade/Slide/Popover/Animate và gửi yêu cầu bất đồng bộ <code>$.get()</code>.
+                        </p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">jQuery Selectors</span>
+                            <span class="skill-tag">Event Chaining</span>
+                            <span class="skill-tag">Animations</span>
+                            <span class="skill-tag">AJAX $.get()</span>
+                        </div>
+                        <div class="journey-actions">
+                            <a href="Lab10/lab10-walkthrough01.html" target="_blank" rel="noopener" class="btn btn-primary">Mở Lab 10</a>
+                            <button type="button" class="btn btn-outline jump-filter" data-filter="lab10">Xem 9 bài</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Lab Results Explorer -->
+        <section class="section" id="ket-qua">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-tag">Sản phẩm thực hành</span>
+                        <h2 class="section-title">Chi tiết kết quả Lab 08, Lab 09 &amp; Lab 10</h2>
+                        <p class="section-desc">
+                            Lọc theo từng bài Lab hoặc nhập từ khóa để tìm nhanh bài walkthrough. Bạn có thể mở từng bài ở tab mới hoặc nhấn <strong>Xem nhanh</strong> để xem ngay trong trang.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="controls-bar reveal">
+                    <div class="filter-tabs" role="tablist" aria-label="Lọc bài theo Lab">
+                        <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">Tất cả (28)</button>
+                        <button type="button" class="filter-tab" data-filter="lab08" role="tab" aria-selected="false">Lab 08 (11)</button>
+                        <button type="button" class="filter-tab" data-filter="lab09" role="tab" aria-selected="false">Lab 09 (8)</button>
+                        <button type="button" class="filter-tab" data-filter="lab10" role="tab" aria-selected="false">Lab 10 (9)</button>
+                    </div>
+
+                    <div class="search-box">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="search" id="searchInput" placeholder="Tìm bài theo tên, kỹ thuật (VD: form, animate)..." aria-label="Tìm kiếm bài thực hành" />
+                    </div>
+                </div>
+
+                <p class="results-info" id="resultsInfo">Đang hiển thị 28 / 28 bài thực hành</p>
+
+                <div class="walkthrough-grid" id="walkthroughGrid" aria-live="polite">
+                    <!-- Rendered dynamically by js/main.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary & Quick Access -->
+        <section class="section" id="tong-ket">
+            <div class="container">
+                <div class="summary-panel reveal">
+                    <div>
+                        <span class="section-tag">Tự đánh giá sau khi hoàn thành</span>
+                        <h3>Tổng kết quá trình hoàn thiện học phần</h3>
+                        <p>
+                            Qua 03 bài Lab 08, 09 và 10, mình đã nắm vững nền tảng JavaScript (mảng, hàm, đối tượng), thao tác DOM, xử lý sự kiện và dùng jQuery cho hiệu ứng động lẫn gọi AJAX. Trong đó, Lab 09 vừa khó vừa hữu ích nhất vì việc kiểm soát sự kiện <code>load</code>, duyệt cây DOM và xác thực form đòi hỏi hiểu rõ cách trình duyệt vận hành. Kiến thức này có thể áp dụng trực tiếp vào website thương mại điện tử như kiểm tra biểu mẫu đăng ký, tính tiền và cập nhật giỏ hàng động, xem trước ảnh sản phẩm hay tải dữ liệu không cần tải lại trang. Thời gian tới, mình cần rèn luyện thêm ES6+, xử lý lỗi bất đồng bộ và tối ưu cấu trúc mã.
+                        </p>
+                        <ul class="summary-checklist">
+                            <li>
+                                <span class="check-icon">&#10003;</span>
+                                <span>Tổ chức đầy đủ cấu trúc thư mục <code>Lab08</code>, <code>Lab09</code>, <code>Lab10</code> kèm CSS, JS và tài nguyên hình ảnh chuẩn theo giáo trình.</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">&#10003;</span>
+                                <span>Kiểm tra cú pháp JavaScript, đảm bảo mọi đường dẫn tương đối và fallback jQuery cục bộ hoạt động ổn định.</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">&#10003;</span>
+                                <span>Thiết kế giao diện Portfolio cá nhân hóa, tương thích máy tính lẫn điện thoại và tích hợp bộ lọc, tìm kiếm, xem nhanh bằng JavaScript.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="quick-jump-card">
+                        <h4>Truy cập nhanh 03 bài Lab</h4>
+                        <div class="quick-jump-list">
+                            <a class="quick-jump-item" href="Lab08/lab08-walkthrough01.html" target="_blank" rel="noopener">
+                                <span>Lab 08 — JavaScript Foundations</span>
+                                <span>&rarr;</span>
+                            </a>
+                            <a class="quick-jump-item" href="Lab09/lab09-walkthrough01.html" target="_blank" rel="noopener">
+                                <span>Lab 09 — DOM &amp; Events</span>
+                                <span>&rarr;</span>
+                            </a>
+                            <a class="quick-jump-item" href="Lab10/lab10-walkthrough01.html" target="_blank" rel="noopener">
+                                <span>Lab 10 — jQuery &amp; AJAX</span>
+                                <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Nguyễn Hoàng Khương</strong> &bull; MSSV: <strong>88243020270</strong> &bull; Lớp học phần: <strong>26C3INF50902701</strong>
+            </div>
+            <div>
+                Portfolio thực hành JavaScript (Lab 08, Lab 09, Lab 10)
+            </div>
+        </div>
+    </footer>
+
+    <!-- Preview Modal -->
+    <div class="modal-backdrop" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-window">
+            <div class="modal-header">
+                <div class="modal-title-group">
+                    <h3 id="modalTitle">Xem nhanh bài thực hành</h3>
+                    <p id="modalPath"></p>
+                </div>
+                <div class="modal-actions">
+                    <a href="#" id="modalOpenNew" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 0.48rem 0.9rem; font-size: 0.82rem;">Mở tab mới</a>
+                    <button type="button" class="icon-btn" id="modalClose" aria-label="Đóng cửa sổ xem nhanh">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <iframe class="modal-frame" id="modalFrame" title="Khung xem trước bài thực hành"></iframe>
+        </div>
+    </div>
+
+    <!-- Back to top -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Lên đầu trang" title="Lên đầu trang">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
